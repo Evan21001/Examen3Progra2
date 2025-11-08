@@ -1,0 +1,25 @@
+═══════════════════════════════════════════════════════════════
+  CREDENCIALES DE ACCESO - VIRTUAL MOVIE RENTAL
+═══════════════════════════════════════════════════════════════
+
+USUARIO NORMAL:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Correo:        evan.duarte@example.com
+Contraseña:    EvanDuarte2025
+Nombre:        Evan Duarte
+Edad:          25
+Tarjeta:       4532-1234-5678-9010
+
+USUARIO ADMINISTRADOR:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Correo:        evan.duarte.admin@example.com
+Contraseña:    AdminEvan2025
+Nombre:        Evan Duarte
+Edad:          30
+Tarjeta:       4532-9876-5432-1098
+
+NOTA: Para activar el rol de Administrador, edita el campo "role"
+      en Firestore de "Usuario" a "Administrador"
+
+═══════════════════════════════════════════════════════════════
+

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Virtual Movie Rental</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="email">Correo Electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="full_name">Nombre Completo</string>
+    <string name="age">Edad</string>
+    <string name="credit_card">Número de Tarjeta de Crédito</string>
+    <string name="photograph">Fotografía</string>
+    <string name="user_profile">Perfil de Usuario</string>
+    <string name="movie_list">Lista de Películas</string>
+    <string name="rent">Rentar</string>
+    <string name="rental_report">Reporte de Rentas</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="select_photo">Seleccionar Foto</string>
+    <string name="rental_start_date">Fecha de Inicio</string>
+    <string name="rental_end_date">Fecha de Fin</string>
+    <string name="rented_by">Rentado por</string>
+    <string name="rental_date">Fecha de Renta</string>
+    <string name="administrator">Administrador</string>
+</resources>
+
